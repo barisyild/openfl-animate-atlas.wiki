@@ -1,5 +1,52 @@
-# test
+# Initializing Asset Manager
 
-# test2
+```haxe
+var animateAtlasAssetManager:AnimateAtlasAssetManager<AnimateAtlasSheet> = new AnimateAtlasAssetManager<AnimateAtlasSheet>(AnimateAtlasSheet);
+```
 
-# test3
+# Loading Assets
+
+### Loading Synchronous Asset
+
+```haxe
+var animateAtlasSheet:AnimateAtlasSheet = animateAtlasAssetManager.loadAssetSync("assets/ninja-girl");
+```
+
+### Loading ASynchronous Asset
+
+```haxe
+var future:Future<AnimateAtlasSheet> = animateAtlasAssetManager.loadAsset("assets/ninja-girl");
+future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
+
+}).onError(function(msg) {
+
+});
+```
+
+### Loading Synchronous Compressed Asset
+
+```haxe
+var animateAtlasSheet:AnimateAtlasSheet = animateAtlasAssetManager.loadCompressedAssetSync("assets/ninja-girl.zip");
+```
+
+### Loading ASynchronous Compressed Asset
+
+```haxe
+var future:Future<AnimateAtlasSheet> = animateAtlasAssetManager.loadCompressedAsset("assets/ninja-girl.zip");
+future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
+
+}).onError(function(msg) {
+
+});
+```
+
+### Loading External ASynchronous Compressed Asset
+
+```haxe
+var future:Future<AnimateAtlasSheet> = animateAtlasAssetManager.requestCompressedAsset("http://example.com/assets/ninja-girl.zip");
+future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
+
+}).onError(function(msg) {
+
+});
+```
