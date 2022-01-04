@@ -50,3 +50,5 @@ future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 
 });
 ```
+
+*Warning: Because of the bom encoding in Haxe json files, it may give the error "**Unexpected token ﻿in JSON at position 0**", please remove the bom encoding.*
