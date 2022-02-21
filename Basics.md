@@ -1,7 +1,7 @@
 ## Creating tile from AnimateAtlasSheet
 
 ```haxe
-var train:AnimateAtlasTileContainer = AnimateAtlasTile.create(animateAtlasSheet);
+var train:AnimateAtlasTile = new AnimateAtlasTile(animateTileAtlasSheet);
 ```
 ## Frame Script
 ```haxe
