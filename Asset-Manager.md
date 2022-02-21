@@ -3,13 +3,13 @@
 ### Loading Synchronous Asset
 
 ```haxe
-var animateAtlasSheet:AnimateAtlasSheet = AnimateAtlasAssetManager.loadAssetSync("assets/ninja-girl");
+var animateTileAtlasSheet:AnimateTileAtlasSheet = AnimateAtlasAssetManager.loadAssetSync("assets/ninja-girl", AnimateTileAtlasSheet);
 ```
 
 ### Loading ASynchronous Asset
 
 ```haxe
-var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.loadAsset("assets/ninja-girl");
+var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.loadAsset("assets/ninja-girl", AnimateTileAtlasSheet);
 future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 
 }).onError(function(msg) {
@@ -20,13 +20,13 @@ future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 ### Loading Synchronous Compressed Asset
 
 ```haxe
-var animateAtlasSheet:AnimateAtlasSheet = AnimateAtlasAssetManager.loadCompressedAssetSync("assets/ninja-girl.zip");
+var animateAtlasSheet:AnimateAtlasSheet = AnimateAtlasAssetManager.loadCompressedAssetSync("assets/ninja-girl.zip", AnimateTileAtlasSheet);
 ```
 
 ### Loading ASynchronous Compressed Asset
 
 ```haxe
-var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.loadCompressedAsset("assets/ninja-girl.zip");
+var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.loadCompressedAsset("assets/ninja-girl.zip", AnimateTileAtlasSheet);
 future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 
 }).onError(function(msg) {
@@ -37,7 +37,7 @@ future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 ### Loading External ASynchronous Compressed Asset
 
 ```haxe
-var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.requestCompressedAsset("http://example.com/assets/ninja-girl.zip");
+var future:Future<AnimateAtlasSheet> = AnimateAtlasAssetManager.requestCompressedAsset("http://example.com/assets/ninja-girl.zip", AnimateTileAtlasSheet);
 future.onComplete(function(animateAtlasSheet:AnimateAtlasSheet) {
 
 }).onError(function(msg) {
